@@ -117,7 +117,7 @@ To execute the automated end-to-end pipeline:
 python src/evaluate.py
 ```
 
-(Note: Ensure the Kaggle dataset is downloaded and placed in the `dataset/` directory before running).
+(Note: Ensure the Kaggle dataset is downloaded, extracted and placed in the `dataset/` directory as `predictive_maintenance.csv` before running).
 
 ### Exploring the Results
 
