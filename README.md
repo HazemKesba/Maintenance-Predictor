@@ -72,7 +72,7 @@ The results can be summarized into the following points:
 
 - **Best Scoring Method:** By fine-tuning the models using `Average Precision`, the precision peaked at 35.23% for the required recall.
 
-- **Unsupervised Learning Dilemma:** `IsolationForest` was in last place (at 5.67% precision). Because the senor data formed a cohesive cloud, the anomalies (broken machines) were buried within sub-clusters of healthy machines. To meet the target recall, the algorithm had to classify these healthy sub-clusters as failures, causing an explosion in False Positives.
+- **Unsupervised Learning Dilemma:** `IsolationForest` was in last place (at 5.67% precision). Because the sensor data formed a cohesive cloud, the anomalies (broken machines) were buried within sub-clusters of healthy machines. To meet the target recall, the algorithm had to classify these healthy sub-clusters as failures, causing an explosion in False Positives.
 
 _Note: For the deep-dive technical breakdowns and t-SNE visualizations, please see [`notebooks/03_conclusion.ipynb`](notebooks/03_conclusion.ipynb)._
 
